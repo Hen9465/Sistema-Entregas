@@ -13,7 +13,7 @@ function ListaEntregas() {
     // Função assíncrona que busca os dados na API
     const buscarEntregas = async () => {
       try {
-        const resposta = await axios.get('http://localhost:3000/api/entregas');
+        const resposta = await axios.get('https://sistema-entregas-fszy.onrender.com/api/entregas');
         setEntregas(resposta.data); // Guarda os dados da API no nosso State
       } catch (error) {
         console.error('Erro ao buscar entregas do Back-end:', error);
