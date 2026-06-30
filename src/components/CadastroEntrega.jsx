@@ -22,7 +22,7 @@ function CadastroEntrega() {
 
     try {
       // Envia os dados para a API em Node.js usando o método POST
-      const resposta = await axios.post('http://localhost:3000/api/entregas', novaEntrega);
+      const resposta = await axios.post('https://sistema-entregas-fszy.onrender.com/api/entregas', novaEntrega);
       
       console.log('Resposta do Servidor:', resposta.data);
       alert('Entrega cadastrada com sucesso! 🎉');
