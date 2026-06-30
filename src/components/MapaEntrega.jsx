@@ -13,7 +13,7 @@ function MapaEntrega() {
   useEffect(() => {
     const buscarEntregaEspecifica = async () => {
       try {
-        const resposta = await axios.get('http://localhost:3000/api/entregas');
+        const resposta = await axios.get('https://sistema-entregas-fszy.onrender.com/api/entregas');
         
         // Como nossa API retorna a lista completa, procuramos a entrega que possui o ID correspondente
         const entregaEncontrada = resposta.data.find(e => e.id === parseInt(id));
